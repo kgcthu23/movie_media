@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# Config
+config.json
+
+# Data
+*.db
+poster_cache/
+backups/
